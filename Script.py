@@ -1,10 +1,9 @@
 class script(object):
-    START_TXT = """<b><u></u></b>
+    START_TXT = """<b><u>10xHuB4u ⚡</u></b>
 
 <b>ʜᴇʏ {}, {}</b>
 
 <b>
-10xHuB4u ⚡️
 ⚡ ɪɴsᴛᴀɴᴛ ᴍᴏᴠɪᴇ & sᴇʀɪᴇs sᴇᴀʀᴄʜ.
 📁 ᴅɪʀᴇᴄᴛ ғɪʟᴇ ᴅᴇʟɪᴠᴇʀʏ.
 🛡 sᴀғᴇ, ғᴀsᴛ & sɪᴍᴘʟᴇ.
@@ -13,12 +12,11 @@ class script(object):
 """
 
 
-    GSTART_TXT = """<b></b>
+    GSTART_TXT = """<b>10xHuB4u ⚡</b>
 
 <b>ʜᴇʏ {},</b>
 
 <b>
-10xHuB4u ⚡️
 ⚡ ɪɴsᴛᴀɴᴛ ᴍᴏᴠɪᴇ & sᴇʀɪᴇs sᴇᴀʀᴄʜ.
 📁 ᴅɪʀᴇᴄᴛ ғɪʟᴇ ᴅᴇʟɪᴠᴇʀʏ.
 🛡 sᴀғᴇ, ғᴀsᴛ & sɪᴍᴘʟᴇ.
