@@ -1,5 +1,6 @@
 class script(object):
     START_TXT = """<b><u></u></b>
+
 <b>ʜᴇʏ {}, {}</b>
 
 <b>
@@ -13,6 +14,7 @@ class script(object):
 
 
     GSTART_TXT = """<b></b>
+
 <b>ʜᴇʏ {},</b>
 
 <b>
