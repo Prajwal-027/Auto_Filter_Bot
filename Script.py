@@ -289,7 +289,7 @@ Mᴇꜱꜱᴀɢᴇ : <b>{}</b>"""
 ◆ ǫᴜᴀʟɪᴛʏ : <b>{quality}</b>
 ◆ ᴀᴜᴅɪᴏ    : <b>{language}</b>
 ◆ ʀᴀᴛɪɴɢ   : <b>{rating}</b>
-{episodes} {single episodes} {combined}
+{episodes}
 
 ━━━━━━━━━━━━━━━━
 🔍 <b>Sᴇᴀʀᴄʜ Hᴇʀᴇ →</b> {search_link}
