@@ -280,7 +280,7 @@ Mᴇꜱꜱᴀɢᴇ : <b>{}</b>"""
 
     
     MOVIE_UPDATE_NOTIFY_TXT = """
-<b><a href={poster_url}></a><a href={imdb_url}>#Recently_Added</a></b>
+#Recently_Added.
 
 📌 ᴛɪᴛʟᴇ : <code>{filename} {year}</code> </namecopy> ⿻ 
 ━━━━━━━━━━━━━━━━
@@ -289,9 +289,9 @@ Mᴇꜱꜱᴀɢᴇ : <b>{}</b>"""
 ◆ ǫᴜᴀʟɪᴛʏ : <b>{quality}</b>
 ◆ ᴀᴜᴅɪᴏ    : <b>{language}</b>
 ◆ ʀᴀᴛɪɴɢ   : <b>{rating}</b>
-{episodes}
+{episodes} {single episodes} {combined} 
 ━━━━━━━━━━━━━━━━
-🔍 <b>Sᴇᴀʀᴄʜ →</b> {search_link}
+🔍 <b>Sᴇᴀʀᴄʜ Hᴇʀᴇ →</b> {search_link}
 ━━━━━━━━━━━━━━━━
 """
 
