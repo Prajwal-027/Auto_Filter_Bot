@@ -276,7 +276,7 @@ Nᴀᴍᴇ : {}
 
 Mᴇꜱꜱᴀɢᴇ : <b>{}</b>"""
     
-    CAPTION = """<blockquote>{file_name}</a></b>\n\n<b><blockquote>👑 Uploaded By : <a href="https://t.me/Tenxhub4u_Backup">[ 10xHuB4u ]</a></b>"""
+    CAPTION = """<blockquote>{file_name}</a></b>\n\n<blockquote><b>👑 Uploaded By : <a href="https://t.me/Tenxhub4u_Backup">[ 10xHuB4u ]</a></b>"""
 
     
     MOVIE_UPDATE_NOTIFY_TXT = """
@@ -284,7 +284,6 @@ Mᴇꜱꜱᴀɢᴇ : <b>{}</b>"""
 
 📌 ᴛɪᴛʟᴇ : <code>{filename} {year}</code> </namecopy> ⿻ 
 ━━━━━━━━━━━━━━━━
-◆ Type : <b>{Type}</b>
 ◆ ɢᴇɴʀᴇs : <b>{genres}</b>
 ◆ ᴏᴛᴛ        : <b>{ott}</b>
 ◆ ǫᴜᴀʟɪᴛʏ : <b>{quality}</b>
