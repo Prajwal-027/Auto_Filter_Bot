@@ -282,7 +282,7 @@ Mᴇꜱꜱᴀɢᴇ : <b>{}</b>"""
     MOVIE_UPDATE_NOTIFY_TXT = """
 <b><a href={poster_url}> {tag} </a><a href={imdb_url}>Recently Added</a></b>
 
-📌 ᴛɪᴛʟᴇ : <code>{filename} {year}</code> </namecopy>
+📌 ᴛɪᴛʟᴇ : <code>{filename} {year}</code> </namecopy> ⿻ 
 ━━━━━━━━━━━━━━━━
 ◆ ɢᴇɴʀᴇs : <b>{genres}</b>
 ◆ ᴏᴛᴛ        : <b>{ott}</b>
