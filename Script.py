@@ -2,22 +2,23 @@ class script(object):
     START_TXT = """<b>ʜᴇʏ {}, {}</b>
 
 <b>
+10xHuB4u ⚡
 ⚡ ɪɴsᴛᴀɴᴛ ᴍᴏᴠɪᴇ & sᴇʀɪᴇs sᴇᴀʀᴄʜ.
 📁 ᴅɪʀᴇᴄᴛ ғɪʟᴇ ᴅᴇʟɪᴠᴇʀʏ.
 🛡 sᴀғᴇ, ғᴀsᴛ & sɪᴍᴘʟᴇ.
 
-<blockquote>💡 Jᴜsᴛ sᴇɴᴅ ᴛʜᴇ ɴᴀᴍᴇ ᴏғ ᴀɴʏ ᴍᴏᴠɪᴇ ᴏʀ ᴛᴠ sᴇʀɪᴇs. I'ʟʟ sᴇᴀʀᴄʜ ᴍʏ ᴅᴀᴛᴀʙᴀsᴇ ᴀɴᴅ ɪɴsᴛᴀɴᴛʟʏ sʜᴀʀᴇ ᴛʜᴇ ʙᴇsᴛ ᴍᴀᴛᴄʜᴇs.</b>
-<blockquote>"""
+<blockquote>💡 Jᴜsᴛ sᴇɴᴅ ᴛʜᴇ ɴᴀᴍᴇ ᴏғ ᴀɴʏ ᴍᴏᴠɪᴇ ᴏʀ ᴛᴠ sᴇʀɪᴇs. I'ʟʟ sᴇᴀʀᴄʜ ᴍʏ ᴅᴀᴛᴀʙᴀsᴇ ᴀɴᴅ ɪɴsᴛᴀɴᴛʟʏ sʜᴀʀᴇ ᴛʜᴇ ʙᴇsᴛ ᴍᴀᴛᴄʜᴇs.<blockquote></b>"""
 
 
     GSTART_TXT = """<b>ʜᴇʏ {},</b>
 
 <b>
+10xHuB4u ⚡
 ⚡ ɪɴsᴛᴀɴᴛ ᴍᴏᴠɪᴇ & sᴇʀɪᴇs sᴇᴀʀᴄʜ.
 📁 ᴅɪʀᴇᴄᴛ ғɪʟᴇ ᴅᴇʟɪᴠᴇʀʏ.
 🛡 sᴀғᴇ, ғᴀsᴛ & sɪᴍᴘʟᴇ.
 
-💡 Jᴜsᴛ sᴇɴᴅ ᴛʜᴇ ɴᴀᴍᴇ ᴏғ ᴀɴʏ ᴍᴏᴠɪᴇ ᴏʀ ᴛᴠ sᴇʀɪᴇs. I'ʟʟ sᴇᴀʀᴄʜ ᴍʏ ᴅᴀᴛᴀʙᴀsᴇ ᴀɴᴅ ɪɴsᴛᴀɴᴛʟʏ sʜᴀʀᴇ ᴛʜᴇ ʙᴇsᴛ ᴍᴀᴛᴄʜᴇs.</b>"""
+<blockquote>💡 Jᴜsᴛ sᴇɴᴅ ᴛʜᴇ ɴᴀᴍᴇ ᴏғ ᴀɴʏ ᴍᴏᴠɪᴇ ᴏʀ ᴛᴠ sᴇʀɪᴇs. I'ʟʟ sᴇᴀʀᴄʜ ᴍʏ ᴅᴀᴛᴀʙᴀsᴇ ᴀɴᴅ ɪɴsᴛᴀɴᴛʟʏ sʜᴀʀᴇ ᴛʜᴇ ʙᴇsᴛ ᴍᴀᴛᴄʜᴇs.</b>"""
 
     
     HELP_TXT = """<b>
@@ -282,18 +283,17 @@ Mᴇꜱꜱᴀɢᴇ : <b>{}</b>"""
 <b><a href={poster_url}>📥</a><a href={imdb_url}>New {tag} Added</a></b>
 
 📌 ᴛɪᴛʟᴇ : <code>{filename} {year}</code> </namecopy>
-
+━━━━━━━━━━━━━━━━
 ◆ ɢᴇɴʀᴇs : <b>{genres}</b>
 ◆ ᴏᴛᴛ        : <b>{ott}</b>
 ◆ ǫᴜᴀʟɪᴛʏ : <b>{quality}</b>
 ◆ ᴀᴜᴅɪᴏ    : <b>{language}</b>
 ◆ ʀᴀᴛɪɴɢ   : <b>{rating}</b>
 {episodes}
-
-
+━━━━━━━━━━━━━━━━
 🔍 <b>Sᴇᴀʀᴄʜ →</b> {search_link}
+━━━━━━━━━━━━━━━━
 """
-
 
     IMDB_TEMPLATE_TXT = """<b><a href={url}>{title}</a> (<a href={url}/releaseinfo>{year}</a>)</b>
 
@@ -408,14 +408,6 @@ sʜᴏᴡɴ ɪɴ : {remaining_seconds} <i>sᴇᴄ</i>⚡️
 ‼️ ᴀꜰᴛᴇʀ ꜱᴇɴᴅɪɴɢ ᴀ ꜱᴄʀᴇᴇɴꜱʜᴏᴛ, ɢɪᴠᴇ ᴜꜱ ꜱᴏᴍᴇ ᴛɪᴍᴇ ᴛᴏ ᴀᴅᴅ ʏᴏᴜ ɪɴ ᴛʜᴇ ᴘʀᴇᴍɪᴜᴍ ʟɪꜱᴛ.
 
 💎 ᴄʜᴇᴄᴋ ʏᴏᴜʀ ᴘʟᴀɴ → /myplan</b>"""
-
-
-
-
-    SOURCE_TXT ="""<b>ՏOᑌᖇᑕᗴ ᑕOᗪᗴ : 👇 </b>
-
-This Is An Open-Source Project. You Can Use It Freely, But Selling The Source Code Is Strictly Prohibited.\n
-ꜱᴏᴜʀᴄᴇ ᴄᴏᴅᴇ ʜᴇʀᴇ ◉› :<a href=https://github.com/Prajwal-027/Auto_Filter_Bot.git>10xHuB4u</a>\n """
 
 
     
