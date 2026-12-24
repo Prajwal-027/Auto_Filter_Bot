@@ -276,8 +276,7 @@ Nᴀᴍᴇ : {}
 
 Mᴇꜱꜱᴀɢᴇ : <b>{}</b>"""
     
-    CAPTION = """</blockquote>{file_name}</a></b>\n\n<b></blockquote> <b>{language}</b> 
-⚠️ Use VLC Player to avoid sound issues & switch languages 👑 Uploaded By : <a href="https://t.me/Tenxhub4u_Backup">[ 10xHuB4u ]</a></b>"""
+    CAPTION = """{file_name}</a></b>\n\n<b> <blockquote><b>{language}</b></blockquote> <blockquote>👑 Uploaded By : <a href="https://t.me/Tenxhub4u_Backup">[ 10xHuB4u ]</a></b></blockquote>"""
 
     
     MOVIE_UPDATE_NOTIFY_TXT = """
