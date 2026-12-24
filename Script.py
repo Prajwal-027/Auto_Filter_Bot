@@ -1,18 +1,17 @@
 class script(object):
-    START_TXT = """<b><u>10xHuB4u ⚡</u></b>
-
-<b>ʜᴇʏ {}, {}</b>
+    START_TXT = """<b>ʜᴇʏ {}, {}</b>
 
 <b>
 ⚡ ɪɴsᴛᴀɴᴛ ᴍᴏᴠɪᴇ & sᴇʀɪᴇs sᴇᴀʀᴄʜ.
 📁 ᴅɪʀᴇᴄᴛ ғɪʟᴇ ᴅᴇʟɪᴠᴇʀʏ.
 🛡 sᴀғᴇ, ғᴀsᴛ & sɪᴍᴘʟᴇ.
+
 💡 Jᴜsᴛ sᴇɴᴅ ᴛʜᴇ ɴᴀᴍᴇ ᴏғ ᴀɴʏ ᴍᴏᴠɪᴇ ᴏʀ ᴛᴠ sᴇʀɪᴇs. I'ʟʟ sᴇᴀʀᴄʜ ᴍʏ ᴅᴀᴛᴀʙᴀsᴇ ᴀɴᴅ ɪɴsᴛᴀɴᴛʟʏ sʜᴀʀᴇ ᴛʜᴇ ʙᴇsᴛ ᴍᴀᴛᴄʜᴇs.</b>
 """
 
 
-    GSTART_TXT = """<b>10xHuB4u ⚡</b>
-<b>ʜᴇʏ {},</b>
+    GSTART_TXT = """<b>ʜᴇʏ {},</b>
+
 <b>
 ⚡ ɪɴsᴛᴀɴᴛ ᴍᴏᴠɪᴇ & sᴇʀɪᴇs sᴇᴀʀᴄʜ.
 📁 ᴅɪʀᴇᴄᴛ ғɪʟᴇ ᴅᴇʟɪᴠᴇʀʏ.
@@ -282,15 +281,15 @@ Mᴇꜱꜱᴀɢᴇ : <b>{}</b>"""
     MOVIE_UPDATE_NOTIFY_TXT = """
 <b><a href={poster_url}>📥</a><a href={imdb_url}>New {tag} Added</a></b>
 
-<blockquote>📌 ᴛɪᴛʟᴇ : <code>{filename} {year}</code>
+📌 ᴛɪᴛʟᴇ : <code>{filename} {year}</code> </namecopy>
 
-🎭 ɢᴇɴʀᴇs : <b>{genres}</b>
-📺 ᴏᴛᴛ        : <b>{ott}</b>
-🎞️ ǫᴜᴀʟɪᴛʏ : <b>{quality}</b>
-🎧 ᴀᴜᴅɪᴏ    : <b>{language}</b>
-🔥 ʀᴀᴛɪɴɢ   : <b>{rating}</b>
+◆ ɢᴇɴʀᴇs : <b>{genres}</b>
+◆ ᴏᴛᴛ        : <b>{ott}</b>
+◆ ǫᴜᴀʟɪᴛʏ : <b>{quality}</b>
+◆ ᴀᴜᴅɪᴏ    : <b>{language}</b>
+◆ ʀᴀᴛɪɴɢ   : <b>{rating}</b>
 {episodes}
-</blockquote>
+
 
 🔍 <b>Sᴇᴀʀᴄʜ →</b> {search_link}
 """
