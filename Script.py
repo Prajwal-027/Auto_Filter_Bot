@@ -7,7 +7,7 @@ class script(object):
 📁 ᴅɪʀᴇᴄᴛ ғɪʟᴇ ᴅᴇʟɪᴠᴇʀʏ.
 🛡 sᴀғᴇ, ғᴀsᴛ & sɪᴍᴘʟᴇ.
 
-<blockquote>💡 Jᴜsᴛ sᴇɴᴅ ᴛʜᴇ ɴᴀᴍᴇ ᴏғ ᴀɴʏ ᴍᴏᴠɪᴇ ᴏʀ ᴛᴠ sᴇʀɪᴇs. I'ʟʟ sᴇᴀʀᴄʜ ᴍʏ ᴅᴀᴛᴀʙᴀsᴇ ᴀɴᴅ ɪɴsᴛᴀɴᴛʟʏ sʜᴀʀᴇ ᴛʜᴇ ʙᴇsᴛ ᴍᴀᴛᴄʜᴇs.<blockquote></b>"""
+</blockquote>💡 Jᴜsᴛ sᴇɴᴅ ᴛʜᴇ ɴᴀᴍᴇ ᴏғ ᴀɴʏ ᴍᴏᴠɪᴇ ᴏʀ ᴛᴠ sᴇʀɪᴇs. I'ʟʟ sᴇᴀʀᴄʜ ᴍʏ ᴅᴀᴛᴀʙᴀsᴇ ᴀɴᴅ ɪɴsᴛᴀɴᴛʟʏ sʜᴀʀᴇ ᴛʜᴇ ʙᴇsᴛ ᴍᴀᴛᴄʜᴇs.</blockquote></b>"""
 
 
     GSTART_TXT = """<b>ʜᴇʏ {},</b>
@@ -18,7 +18,7 @@ class script(object):
 📁 ᴅɪʀᴇᴄᴛ ғɪʟᴇ ᴅᴇʟɪᴠᴇʀʏ.
 🛡 sᴀғᴇ, ғᴀsᴛ & sɪᴍᴘʟᴇ.
 
-<blockquote>💡 Jᴜsᴛ sᴇɴᴅ ᴛʜᴇ ɴᴀᴍᴇ ᴏғ ᴀɴʏ ᴍᴏᴠɪᴇ ᴏʀ ᴛᴠ sᴇʀɪᴇs. I'ʟʟ sᴇᴀʀᴄʜ ᴍʏ ᴅᴀᴛᴀʙᴀsᴇ ᴀɴᴅ ɪɴsᴛᴀɴᴛʟʏ sʜᴀʀᴇ ᴛʜᴇ ʙᴇsᴛ ᴍᴀᴛᴄʜᴇs.</b>"""
+</blockquote>💡 Jᴜsᴛ sᴇɴᴅ ᴛʜᴇ ɴᴀᴍᴇ ᴏғ ᴀɴʏ ᴍᴏᴠɪᴇ ᴏʀ ᴛᴠ sᴇʀɪᴇs. I'ʟʟ sᴇᴀʀᴄʜ ᴍʏ ᴅᴀᴛᴀʙᴀsᴇ ᴀɴᴅ ɪɴsᴛᴀɴᴛʟʏ sʜᴀʀᴇ ᴛʜᴇ ʙᴇsᴛ ᴍᴀᴛᴄʜᴇs.</blockquote></b>"""
 
     
     HELP_TXT = """<b>
@@ -276,7 +276,7 @@ Nᴀᴍᴇ : {}
 
 Mᴇꜱꜱᴀɢᴇ : <b>{}</b>"""
     
-    CAPTION = """<blockquote>{file_name}</a></b>\n\n<blockquote><b>👑 Uploaded By : <a href="https://t.me/Tenxhub4u_Backup">[ 10xHuB4u ]</a></b>"""
+    CAPTION = """</blockquote>{file_name}</a></b>\n\n<b></blockquote> 👑 Uploaded By : <a href="https://t.me/Tenxhub4u_Backup">[ 10xHuB4u ]</a></b>"""
 
     
     MOVIE_UPDATE_NOTIFY_TXT = """
