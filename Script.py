@@ -276,7 +276,7 @@ Nᴀᴍᴇ : {}
 
 Mᴇꜱꜱᴀɢᴇ : <b>{}</b>"""
     
-    CAPTION = """{file_name}</a></b>\n\n<b>👑 Uploaded By : <a href="https://t.me/Tenxhub4u_Backup">[ 10xHuB4u ]</a></b>"""
+    CAPTION = """<blockquote>{file_name}</a></b>\n\n<b><blockquote>👑 Uploaded By : <a href="https://t.me/Tenxhub4u_Backup">[ 10xHuB4u ]</a></b>"""
 
     
     MOVIE_UPDATE_NOTIFY_TXT = """
