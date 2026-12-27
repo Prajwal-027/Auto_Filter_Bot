@@ -1,6 +1,5 @@
 class script(object):
     START_TXT = """<b>ʜᴇʏ {}, {}</b>
-
 <b>
 10xHuB4u ⚡
 ⚡ ɪɴsᴛᴀɴᴛ ᴍᴏᴠɪᴇ & sᴇʀɪᴇs sᴇᴀʀᴄʜ.
@@ -11,7 +10,6 @@ class script(object):
 
 
     GSTART_TXT = """<b>ʜᴇʏ {},</b>
-
 <b>
 10xHuB4u ⚡
 ⚡ ɪɴsᴛᴀɴᴛ ᴍᴏᴠɪᴇ & sᴇʀɪᴇs sᴇᴀʀᴄʜ.
@@ -284,9 +282,9 @@ Mᴇꜱꜱᴀɢᴇ : <b>{}</b>"""
 📌 ᴛɪᴛʟᴇ : <code>{filename} {year}</code> </namecopy> ⿻ 
 ━━━━━━━━━━━━━━━━
 ◆ ɢᴇɴʀᴇs : <b>{genres}</b>
-◆ ᴏᴛᴛ    : <b>{ott}</b>
+◆ ᴏᴛᴛ        : <b>{ott}</b>
 ◆ ǫᴜᴀʟɪᴛʏ : <b>{quality}</b>
-◆ ᴀᴜᴅɪᴏ   : <b>{language Multi.PL}</b>
+◆ ᴀᴜᴅɪᴏ    : <b>{language}</b>
 ◆ ʀᴀᴛɪɴɢ   : <b>{rating}</b>
 {episodes}
 ━━━━━━━━━━━━━━━━
