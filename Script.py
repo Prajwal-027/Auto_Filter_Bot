@@ -284,11 +284,11 @@ Mᴇꜱꜱᴀɢᴇ : <b>{}</b>"""
 📌 ᴛɪᴛʟᴇ : <code>{filename} {year}</code> </namecopy> ⿻ 
 ━━━━━━━━━━━━━━━━
 ◆ ɢᴇɴʀᴇs : <b>{genres}</b>
-◆ ᴏᴛᴛ        : <b>{ott}</b>
-◆ ǫᴜᴀʟɪᴛʏ : <b>{480p 720pHEVC 720p 1080p 2160P 4k}</b>
-◆ ᴀᴜᴅɪᴏ    : <b>{language Multi.PL}</b>
+◆ ᴏᴛᴛ    : <b>{ott}</b>
+◆ ǫᴜᴀʟɪᴛʏ : <b>{quality}</b>
+◆ ᴀᴜᴅɪᴏ   : <b>{language Multi.PL}</b>
 ◆ ʀᴀᴛɪɴɢ   : <b>{rating}</b>
-{episodes}
+◆ Sᴇᴀsᴏɴ : {episodes}
 ━━━━━━━━━━━━━━━━
 🔍 <b>Sᴇᴀʀᴄʜ Hᴇʀᴇ →</b> {search_link}
 ━━━━━━━━━━━━━━━━
