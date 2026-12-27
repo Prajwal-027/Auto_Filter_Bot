@@ -276,21 +276,19 @@ Nᴀᴍᴇ : {}
 
 Mᴇꜱꜱᴀɢᴇ : <b>{}</b>"""
     
-    CAPTION = """{file_name}</a></b>\n\n<b><blockquote>👑 Uploaded By : <a href="https://t.me/Tenxhub4u_Backup">[ 10xHuB4u ]</a></b></blockquote>"""
+    CAPTION = """{file_name}</a>https://t.me/Tenxhub4u_Backup</b>\n\n<b><blockquote>👑 Uploaded By : <a href="https://t.me/Tenxhub4u_Backup">[ 10xHuB4u ]</a></b></blockquote>"""
 
     
     MOVIE_UPDATE_NOTIFY_TXT = """
 #Recently_Added.
-
 📌 ᴛɪᴛʟᴇ : <code>{filename} {year}</code> </namecopy> ⿻ 
 ━━━━━━━━━━━━━━━━
 ◆ ɢᴇɴʀᴇs : <b>{genres}</b>
 ◆ ᴏᴛᴛ        : <b>{ott}</b>
-◆ ǫᴜᴀʟɪᴛʏ : <b>{quality}</b>
-◆ ᴀᴜᴅɪᴏ    : <b>{language}</b>
+◆ ǫᴜᴀʟɪᴛʏ : <b>{480p 720pHEVC 720p 1080p 2160P 4k}</b>
+◆ ᴀᴜᴅɪᴏ    : <b>{language Multi.PL}</b>
 ◆ ʀᴀᴛɪɴɢ   : <b>{rating}</b>
 {episodes}
-
 ━━━━━━━━━━━━━━━━
 🔍 <b>Sᴇᴀʀᴄʜ Hᴇʀᴇ →</b> {search_link}
 ━━━━━━━━━━━━━━━━
