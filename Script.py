@@ -288,7 +288,7 @@ Mᴇꜱꜱᴀɢᴇ : <b>{}</b>"""
 ◆ ǫᴜᴀʟɪᴛʏ : <b>{quality}</b>
 ◆ ᴀᴜᴅɪᴏ   : <b>{language Multi.PL}</b>
 ◆ ʀᴀᴛɪɴɢ   : <b>{rating}</b>
-◆ {episodes}
+{episodes}
 ━━━━━━━━━━━━━━━━
 🔍 <b>Sᴇᴀʀᴄʜ Hᴇʀᴇ →</b> {search_link}
 ━━━━━━━━━━━━━━━━
