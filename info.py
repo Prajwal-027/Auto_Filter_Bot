@@ -163,7 +163,7 @@ LANGUAGES = {
     "ᴍᴀʀᴀᴛʜɪ": "mar",
     "ᴘᴜɴᴊᴀʙɪ": "pun"
 }
-QUALITIES = ["360P", "480P", "720P", "720pHEVC", "1080P", "1440P", "2160P", "4K"]
+QUALITIES = ["360P", "480P", "720P", "1080P", "1440P", "2160P", "4K"]
 
 SEASON_COUNT = 12
 SEASONS = [f"S{str(i).zfill(2)}" for i in range(1, SEASON_COUNT + 1)]
