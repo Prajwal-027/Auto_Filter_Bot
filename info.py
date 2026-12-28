@@ -131,15 +131,15 @@ INDEX_CAPTION = is_enabled(environ.get('SAVE_CAPTION', "True"), True)
 COVERX = is_enabled(environ.get('COVERX', "True"), True)
 PROTECT_CONTENT = is_enabled(environ.get('PROTECT_CONTENT', "False"), False)
 PM_SEARCH = is_enabled(environ.get('PM_SEARCH', "True"), True)
-EMOJI_MODE = is_enabled(environ.get('EMOJI_MODE', "True"), True)
-BUTTON_MODE = is_enabled(environ.get('BUTTON_MODE', "False"), False)
+EMOJI_MODE = is_enabled(environ.get('EMOJI_MODE', "False"), True)
+BUTTON_MODE = is_enabled(environ.get('BUTTON_MODE', "True"), False)
 P_TTI_SHOW_OFF = is_enabled(environ.get('P_TTI_SHOW_OFF', "False"), False)
 MAX_BTN = is_enabled(environ.get('MAX_BTN', "True"), True)
 NO_RESULTS_MSG = is_enabled(environ.get("NO_RESULTS_MSG", "True"), True)
 SPELL_CHECK_REPLY = is_enabled(environ.get("SPELL_CHECK_REPLY", "True"), True)
-MELCOW_NEW_USERS = is_enabled(environ.get('MELCOW_NEW_USERS', "False"), False)
+MELCOW_NEW_USERS = is_enabled(environ.get('MELCOW_NEW_USERS', "True"), False)
 ULTRA_FAST_MODE = is_enabled(environ.get('ULTRA_FAST_MODE'), False)
-MAINTENANCE = is_enabled(environ.get('MAINTENANCE', "False"), False)
+MAINTENANCE = is_enabled(environ.get('MAINTENANCE', "True"), False)
 
 # Captions & Alerts
 CUSTOM_FILE_CAPTION = environ.get("CUSTOM_FILE_CAPTION", f"{script.CAPTION}")
@@ -163,7 +163,7 @@ LANGUAGES = {
     "ᴍᴀʀᴀᴛʜɪ": "mar",
     "ᴘᴜɴᴊᴀʙɪ": "pun"
 }
-QUALITIES = ["360P", "480P", "720P", "1080P", "1440P", "2160P", "4K"]
+QUALITIES = ["360P", "480P", "720P", "720pHEVC", "1080P", "1440P", "2160P", "4K"]
 
 SEASON_COUNT = 12
 SEASONS = [f"S{str(i).zfill(2)}" for i in range(1, SEASON_COUNT + 1)]
@@ -225,8 +225,8 @@ THREE_VERIFY_GAP = int(environ.get('THREE_VERIFY_GAP', "54000"))   # 15 hours
 # ==============================================================================
 # 8. PREMIUM PLANS & PAYMENT CONFIGURATION
 # ==============================================================================
-QR_CODE = environ.get('QR_CODE', 'ɴᴏ ᴀᴠᴀɪʟᴀʙʟᴇ ʀɪɢʜᴛ ɴᴏᴡ')
-OWNER_UPI_ID = environ.get('OWNER_UPI_ID', 'ɴᴏ ᴀᴠᴀɪʟᴀʙʟᴇ ʀɪɢʜᴛ ɴᴏᴡ')
+QR_CODE = environ.get('QR_CODE', 'https://i.ibb.co/RTpN1Ytt/photo-AQADz-RVr-G9y2-UVV.jpg')
+OWNER_UPI_ID = environ.get('OWNER_UPI_ID', 'https://t.me/xp_prajwal')
 
 # Stars / Premium Pricing Structure {Amount: "Duration"}
 STAR_PREMIUM_PLANS = {
