@@ -291,7 +291,17 @@ Mᴇꜱꜱᴀɢᴇ : <b>{}</b>"""
 🔍 <b>Sᴇᴀʀᴄʜ Hᴇʀᴇ →</b> {search_link}
 ━━━━━━━━━━━━━━━━
 """
-
+   
+    MOVIE_UPDATE_NOTIFY_TXT = """
+#Recently_Added.
+📌 ᴛɪᴛʟᴇ : <code>{filename} {year}</code> </namecopy> ⿻ 
+━━━━━━━━━━━━━━━━
+◆ {episodes}
+━━━━━━━━━━━━━━━━
+🔍 <b>Sᴇᴀʀᴄʜ Hᴇʀᴇ →</b> {search_link}
+━━━━━━━━━━━━━━━━
+"""
+   
     IMDB_TEMPLATE_TXT = """<b><a href={url}>{title}</a> (<a href={url}/releaseinfo>{year}</a>)</b>
 
 ʀᴀᴛɪɴɢ : <a href={url}/ratings>{rating}</a>
