@@ -286,6 +286,7 @@ Mᴇꜱꜱᴀɢᴇ : <b>{}</b>"""
 ◆ ǫᴜᴀʟɪᴛʏ : <b>{quality}</b>
 ◆ ᴀᴜᴅɪᴏ    : <b>{language}</b>
 ◆ ʀᴀᴛɪɴɢ   : <b>{rating}</b>
+◆ Dᴜʀᴀᴛɪᴏɴ   : <b>{duration}</b>
 {episodes}
 ━━━━━━━━━━━━━━━━
 🔍 <b>Sᴇᴀʀᴄʜ Hᴇʀᴇ →</b> {search_link}
