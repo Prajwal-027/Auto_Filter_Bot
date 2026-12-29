@@ -278,7 +278,7 @@ Mᴇꜱꜱᴀɢᴇ : <b>{}</b>"""
 
     
     MOVIE_UPDATE_NOTIFY_TXT = """
-    <b><a href={poster_url}>.</a><a href={imdb_url}>#{tag}_Added</a></b>
+    <b><a href={poster_url}>new</a><a href={imdb_url}>_Added</a></b>
 
 📌 ᴛɪᴛʟᴇ : <code>{filename} {year}</code> </namecopy> ⿻ 
 ━━━━━━━━━━━━━━━━
