@@ -226,7 +226,7 @@ THREE_VERIFY_GAP = int(environ.get('THREE_VERIFY_GAP', "54000"))   # 15 hours
 # 8. PREMIUM PLANS & PAYMENT CONFIGURATION
 # ==============================================================================
 QR_CODE = environ.get('QR_CODE', 'https://i.ibb.co/RTpN1Ytt/photo-AQADz-RVr-G9y2-UVV.jpg')
-OWNER_UPI_ID = environ.get('OWNER_UPI_ID', 'https://t.me/xp_prajwal')
+OWNER_UPI_ID = environ.get('OWNER_UPI_ID', 'DM Admin')
 
 # Stars / Premium Pricing Structure {Amount: "Duration"}
 STAR_PREMIUM_PLANS = {
