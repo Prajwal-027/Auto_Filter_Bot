@@ -285,10 +285,10 @@ Mᴇꜱꜱᴀɢᴇ : <b>{}</b>"""
 ◆ ɢᴇɴʀᴇs : <b>{genres}</b>
 ◆ ᴏᴛᴛ        : <b>{ott}</b>
 ◆ ǫᴜᴀʟɪᴛʏ : <b>{quality}</b>
-◆ Dᴜʀᴀᴛɪᴏɴ : {remaining_seconds,time} <i>sᴇᴄ,time</i>⚡️
 ◆ ᴀᴜᴅɪᴏ    : <b>{language}</b>
 ◆ ʀᴀᴛɪɴɢ   : <b>{rating}</b>
-{episodes}
+
+{episodes} :
 ━━━━━━━━━━━━━━━━
 🔍 <b>Sᴇᴀʀᴄʜ Hᴇʀᴇ →</b> {search_link}
 ━━━━━━━━━━━━━━━━
