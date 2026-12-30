@@ -118,8 +118,8 @@ TZ = pytz.timezone(TIMEZONE)
 # ==============================================================================
 # 5. SEARCH & FILTERING ENGINE SETTINGS
 # ==============================================================================
-CACHE_TIME = int(environ.get('CACHE_TIME', 300))                 # In-memory cache duration in seconds
-DELETE_TIME = int(environ.get("DELETE_TIME", "300"))              # Auto-delete message timer (seconds)
+CACHE_TIME = int(environ.get('CACHE_TIME', 120))                 # In-memory cache duration in seconds
+DELETE_TIME = int(environ.get("DELETE_TIME", "120"))              # Auto-delete message timer (seconds)
 MAX_LIST_ELM = int(environ.get("MAX_LIST_ELM") or 10) or None     # Search list items per page
 MAX_B_TN = environ.get("MAX_B_TN", "5")                           # Max buttons per row
 
@@ -128,7 +128,7 @@ AUTO_FFILTER = is_enabled(environ.get('AUTO_FFILTER', "True"), True)
 AUTO_DELETE = is_enabled(environ.get('AUTO_DELETE', "True"), True)
 USE_CAPTION_FILTER = is_enabled(environ.get('USE_CAPTION_FILTER', "True"), True)
 INDEX_CAPTION = is_enabled(environ.get('SAVE_CAPTION', "True"), True)
-COVERX = is_enabled(environ.get('COVERX', "True"), True)
+COVERX = is_enabled(environ.get('COVERX', "False"), True)
 PROTECT_CONTENT = is_enabled(environ.get('PROTECT_CONTENT', "False"), False)
 PM_SEARCH = is_enabled(environ.get('PM_SEARCH', "True"), True)
 EMOJI_MODE = is_enabled(environ.get('EMOJI_MODE', "False"), True)
@@ -163,7 +163,7 @@ LANGUAGES = {
     "ᴍᴀʀᴀᴛʜɪ": "mar",
     "ᴘᴜɴᴊᴀʙɪ": "pun"
 }
-QUALITIES = ["360P", "480P", "720P", "1080P", "1440P", "2160P", "4K"]
+QUALITIES = ["360P", "480P", "720P", "720pHEVC", "1080P", "1440P", "2160P", "4K"]
 
 SEASON_COUNT = 12
 SEASONS = [f"S{str(i).zfill(2)}" for i in range(1, SEASON_COUNT + 1)]
@@ -182,14 +182,14 @@ BAD_WORDS = {
 # ==============================================================================
 MOVIE_UPDATE_NOTIFICATION = is_enabled(environ.get('MOVIE_UPDATE_NOTIFICATION', "True"), False)
 MOVIE_UPDATE_CHANNEL = int(environ.get('MOVIE_UPDATE_CHANNEL', '-1003200834416'))
-DREAMXBOTZ_IMAGE_FETCH = is_enabled(environ.get('DREAMXBOTZ_IMAGE_FETCH', "True"), True)
+DREAMXBOTZ_IMAGE_FETCH = is_enabled(environ.get('DREAMXBOTZ_IMAGE_FETCH', "False"), True)
 LINK_PREVIEW = is_enabled(environ.get('LINK_PREVIEW', "False"), False)
-ABOVE_PREVIEW = is_enabled(environ.get('ABOVE_PREVIEW', "True"), True)
+ABOVE_PREVIEW = is_enabled(environ.get('ABOVE_PREVIEW', "False"), True)
 
 # The Movie Database (TMDB) API Key
 TMDB_API_KEY = environ.get('TMDB_API_KEY', '')
 TMDB_POSTER = is_enabled(environ.get('TMDB_POSTER', "True"), True)
-TMDB_ON_SEARCH = is_enabled(environ.get('TMDB_ON_SEARCH', "False"), False)
+TMDB_ON_SEARCH = is_enabled(environ.get('TMDB_ON_SEARCH', "True"), False)
 LANDSCAPE_POSTER = is_enabled(environ.get('LANDSCAPE_POSTER', "True"), True)
 
 
